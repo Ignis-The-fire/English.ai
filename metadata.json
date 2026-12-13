@@ -1,0 +1,6 @@
+{
+  "name": "English.ai",
+  "description": "Kid-friendly English learning app with offline A-Z phonics, AI daily flashcards, mini-quizzes, and Buddy AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

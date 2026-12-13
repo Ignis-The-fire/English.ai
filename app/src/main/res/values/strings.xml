@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">English.ai</string>
+    <string name="tab_alphabet">Alphabet</string>
+    <string name="tab_lessons">Lessons</string>
+    <string name="tab_quiz">Quiz</string>
+    <string name="tab_buddy">Buddy AI</string>
+    <string name="settings_title">Setup &amp; Language</string>
+    <string name="settings_content_desc">Open settings and API key setup</string>
+    <string name="speak_content_desc">Listen aloud</string>
+    <string name="slow_repeat">Slow Repeat</string>
+    <string name="buddy_avatar_desc">Buddy the friendly owl teacher</string>
+</resources>
